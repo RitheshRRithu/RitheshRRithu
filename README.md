@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full Stack DEveloper | Java Developer | Data Analyst
+Full Stack Developer | Java Developer | Data Analyst
 
 
 ## 🌐 Socials:
